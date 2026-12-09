@@ -1,0 +1,15 @@
+source_table,setting,phase1_raw_length_multiplier,phase1_batch_multiplier,tst_steps,bag_size,tst_raw_tokens,total_steps,total_raw_tokens,b200_hours,final_loss
+2,Baseline,1,1,,,,20000,42B,247,2.753
+2,Baseline w/ Longer Seq. Len.,6,1/6,,,,20000,42B,272,2.794
+2,TST w/o Additional Data,1,1,,,,20000,42B,199,2.717
+2,Baseline w/ More Steps,1,1,,,,50000,105B,622,2.640
+2,Baseline w/ Larger Batch,1,6,,,,20000,105B,625,2.643
+2,TST w/ Longer Seq. Len.,6,1,,,,20000,105B,247,2.676
+2,TST w/ Larger Batch,1,6,,,,20000,105B,243,2.675
+3,Dense Baseline,,,,,,20000,42B,247,2.753
+3,Dense TST,,,6000,6,75B,20000,105B,247,2.676
+3,Dense TST w/ Randomization,,,6000,6,75B,20000,105B,247,2.938
+4,Baseline w/ AdamW,,,,,,20000,42B,247,2.753
+4,TST w/ AdamW,,,,,,20000,105B,247,2.676
+4,Baseline w/ Muon,,,,,,20000,42B,255,2.731
+4,TST w/ Muon,,,,,,20000,105B,255,2.649

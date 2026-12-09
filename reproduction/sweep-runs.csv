@@ -1,0 +1,503 @@
+model,total_steps,weighting,bag_size,tst_step_ratio,reported_tables,superposition_preset,token_level_preset,switch_step
+270m,100000,uniform,1,0.0,7 17 18 19 20 21 22 23,,270m-100k-baseline,0
+270m,100000,uniform,2,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r10,10000
+270m,100000,uniform,2,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r20,20000
+270m,100000,uniform,2,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r30,30000
+270m,100000,uniform,2,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r40,40000
+270m,100000,uniform,2,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r50,50000
+270m,100000,uniform,2,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r60,60000
+270m,100000,uniform,2,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r70,70000
+270m,100000,uniform,2,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r80,80000
+270m,100000,uniform,2,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s2-parent,270m-100k-uniform-s2-r90,90000
+270m,100000,uniform,2,1.0,7,270m-100k-uniform-s2-parent,,100000
+270m,100000,uniform,3,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r10,10000
+270m,100000,uniform,3,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r20,20000
+270m,100000,uniform,3,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r30,30000
+270m,100000,uniform,3,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r40,40000
+270m,100000,uniform,3,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r50,50000
+270m,100000,uniform,3,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r60,60000
+270m,100000,uniform,3,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r70,70000
+270m,100000,uniform,3,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r80,80000
+270m,100000,uniform,3,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s3-parent,270m-100k-uniform-s3-r90,90000
+270m,100000,uniform,3,1.0,7,270m-100k-uniform-s3-parent,,100000
+270m,100000,uniform,4,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r10,10000
+270m,100000,uniform,4,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r20,20000
+270m,100000,uniform,4,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r30,30000
+270m,100000,uniform,4,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r40,40000
+270m,100000,uniform,4,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r50,50000
+270m,100000,uniform,4,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r60,60000
+270m,100000,uniform,4,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r70,70000
+270m,100000,uniform,4,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r80,80000
+270m,100000,uniform,4,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s4-parent,270m-100k-uniform-s4-r90,90000
+270m,100000,uniform,4,1.0,7,270m-100k-uniform-s4-parent,,100000
+270m,100000,uniform,5,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r10,10000
+270m,100000,uniform,5,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r20,20000
+270m,100000,uniform,5,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r30,30000
+270m,100000,uniform,5,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r40,40000
+270m,100000,uniform,5,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r50,50000
+270m,100000,uniform,5,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r60,60000
+270m,100000,uniform,5,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r70,70000
+270m,100000,uniform,5,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r80,80000
+270m,100000,uniform,5,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s5-parent,270m-100k-uniform-s5-r90,90000
+270m,100000,uniform,5,1.0,7,270m-100k-uniform-s5-parent,,100000
+270m,100000,uniform,6,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r10,10000
+270m,100000,uniform,6,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r20,20000
+270m,100000,uniform,6,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r30,30000
+270m,100000,uniform,6,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r40,40000
+270m,100000,uniform,6,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r50,50000
+270m,100000,uniform,6,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r60,60000
+270m,100000,uniform,6,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r70,70000
+270m,100000,uniform,6,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r80,80000
+270m,100000,uniform,6,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s6-parent,270m-100k-uniform-s6-r90,90000
+270m,100000,uniform,6,1.0,7,270m-100k-uniform-s6-parent,,100000
+270m,100000,uniform,7,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r10,10000
+270m,100000,uniform,7,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r20,20000
+270m,100000,uniform,7,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r30,30000
+270m,100000,uniform,7,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r40,40000
+270m,100000,uniform,7,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r50,50000
+270m,100000,uniform,7,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r60,60000
+270m,100000,uniform,7,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r70,70000
+270m,100000,uniform,7,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r80,80000
+270m,100000,uniform,7,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s7-parent,270m-100k-uniform-s7-r90,90000
+270m,100000,uniform,7,1.0,7,270m-100k-uniform-s7-parent,,100000
+270m,100000,uniform,8,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r10,10000
+270m,100000,uniform,8,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r20,20000
+270m,100000,uniform,8,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r30,30000
+270m,100000,uniform,8,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r40,40000
+270m,100000,uniform,8,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r50,50000
+270m,100000,uniform,8,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r60,60000
+270m,100000,uniform,8,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r70,70000
+270m,100000,uniform,8,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r80,80000
+270m,100000,uniform,8,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s8-parent,270m-100k-uniform-s8-r90,90000
+270m,100000,uniform,8,1.0,7,270m-100k-uniform-s8-parent,,100000
+270m,100000,uniform,9,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r10,10000
+270m,100000,uniform,9,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r20,20000
+270m,100000,uniform,9,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r30,30000
+270m,100000,uniform,9,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r40,40000
+270m,100000,uniform,9,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r50,50000
+270m,100000,uniform,9,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r60,60000
+270m,100000,uniform,9,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r70,70000
+270m,100000,uniform,9,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r80,80000
+270m,100000,uniform,9,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s9-parent,270m-100k-uniform-s9-r90,90000
+270m,100000,uniform,9,1.0,7,270m-100k-uniform-s9-parent,,100000
+270m,100000,uniform,10,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r10,10000
+270m,100000,uniform,10,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r20,20000
+270m,100000,uniform,10,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r30,30000
+270m,100000,uniform,10,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r40,40000
+270m,100000,uniform,10,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r50,50000
+270m,100000,uniform,10,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r60,60000
+270m,100000,uniform,10,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r70,70000
+270m,100000,uniform,10,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r80,80000
+270m,100000,uniform,10,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s10-parent,270m-100k-uniform-s10-r90,90000
+270m,100000,uniform,10,1.0,7,270m-100k-uniform-s10-parent,,100000
+270m,100000,uniform,11,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r10,10000
+270m,100000,uniform,11,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r20,20000
+270m,100000,uniform,11,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r30,30000
+270m,100000,uniform,11,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r40,40000
+270m,100000,uniform,11,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r50,50000
+270m,100000,uniform,11,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r60,60000
+270m,100000,uniform,11,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r70,70000
+270m,100000,uniform,11,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r80,80000
+270m,100000,uniform,11,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s11-parent,270m-100k-uniform-s11-r90,90000
+270m,100000,uniform,11,1.0,7,270m-100k-uniform-s11-parent,,100000
+270m,100000,uniform,12,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r10,10000
+270m,100000,uniform,12,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r20,20000
+270m,100000,uniform,12,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r30,30000
+270m,100000,uniform,12,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r40,40000
+270m,100000,uniform,12,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r50,50000
+270m,100000,uniform,12,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r60,60000
+270m,100000,uniform,12,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r70,70000
+270m,100000,uniform,12,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r80,80000
+270m,100000,uniform,12,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s12-parent,270m-100k-uniform-s12-r90,90000
+270m,100000,uniform,12,1.0,7,270m-100k-uniform-s12-parent,,100000
+270m,100000,uniform,13,0.1,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r10,10000
+270m,100000,uniform,13,0.2,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r20,20000
+270m,100000,uniform,13,0.3,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r30,30000
+270m,100000,uniform,13,0.4,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r40,40000
+270m,100000,uniform,13,0.5,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r50,50000
+270m,100000,uniform,13,0.6,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r60,60000
+270m,100000,uniform,13,0.7,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r70,70000
+270m,100000,uniform,13,0.8,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r80,80000
+270m,100000,uniform,13,0.9,7 17 18 19 20 21 22 23,270m-100k-uniform-s13-parent,270m-100k-uniform-s13-r90,90000
+270m,100000,uniform,13,1.0,7,270m-100k-uniform-s13-parent,,100000
+270m,20000,uniform,1,0.0,6 10 11 12 13 14 15 16,,270m-20k-baseline,0
+270m,20000,uniform,2,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r10,2000
+270m,20000,uniform,2,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r20,4000
+270m,20000,uniform,2,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r30,6000
+270m,20000,uniform,2,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r40,8000
+270m,20000,uniform,2,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r50,10000
+270m,20000,uniform,2,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r60,12000
+270m,20000,uniform,2,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r70,14000
+270m,20000,uniform,2,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r80,16000
+270m,20000,uniform,2,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s2-parent,270m-20k-uniform-s2-r90,18000
+270m,20000,uniform,2,1.0,6,270m-20k-uniform-s2-parent,,20000
+270m,20000,uniform,3,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r10,2000
+270m,20000,uniform,3,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r20,4000
+270m,20000,uniform,3,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r30,6000
+270m,20000,uniform,3,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r40,8000
+270m,20000,uniform,3,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r50,10000
+270m,20000,uniform,3,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r60,12000
+270m,20000,uniform,3,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r70,14000
+270m,20000,uniform,3,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r80,16000
+270m,20000,uniform,3,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s3-parent,270m-20k-uniform-s3-r90,18000
+270m,20000,uniform,3,1.0,6,270m-20k-uniform-s3-parent,,20000
+270m,20000,uniform,4,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r10,2000
+270m,20000,uniform,4,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r20,4000
+270m,20000,uniform,4,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r30,6000
+270m,20000,uniform,4,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r40,8000
+270m,20000,uniform,4,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r50,10000
+270m,20000,uniform,4,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r60,12000
+270m,20000,uniform,4,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r70,14000
+270m,20000,uniform,4,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r80,16000
+270m,20000,uniform,4,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s4-parent,270m-20k-uniform-s4-r90,18000
+270m,20000,uniform,4,1.0,6,270m-20k-uniform-s4-parent,,20000
+270m,20000,uniform,5,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r10,2000
+270m,20000,uniform,5,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r20,4000
+270m,20000,uniform,5,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r30,6000
+270m,20000,uniform,5,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r40,8000
+270m,20000,uniform,5,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r50,10000
+270m,20000,uniform,5,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r60,12000
+270m,20000,uniform,5,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r70,14000
+270m,20000,uniform,5,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r80,16000
+270m,20000,uniform,5,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s5-parent,270m-20k-uniform-s5-r90,18000
+270m,20000,uniform,5,1.0,6,270m-20k-uniform-s5-parent,,20000
+270m,20000,uniform,6,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r10,2000
+270m,20000,uniform,6,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r20,4000
+270m,20000,uniform,6,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r30,6000
+270m,20000,uniform,6,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r40,8000
+270m,20000,uniform,6,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r50,10000
+270m,20000,uniform,6,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r60,12000
+270m,20000,uniform,6,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r70,14000
+270m,20000,uniform,6,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r80,16000
+270m,20000,uniform,6,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s6-parent,270m-20k-uniform-s6-r90,18000
+270m,20000,uniform,6,1.0,6,270m-20k-uniform-s6-parent,,20000
+270m,20000,uniform,7,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r10,2000
+270m,20000,uniform,7,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r20,4000
+270m,20000,uniform,7,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r30,6000
+270m,20000,uniform,7,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r40,8000
+270m,20000,uniform,7,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r50,10000
+270m,20000,uniform,7,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r60,12000
+270m,20000,uniform,7,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r70,14000
+270m,20000,uniform,7,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r80,16000
+270m,20000,uniform,7,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s7-parent,270m-20k-uniform-s7-r90,18000
+270m,20000,uniform,7,1.0,6,270m-20k-uniform-s7-parent,,20000
+270m,20000,uniform,8,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r10,2000
+270m,20000,uniform,8,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r20,4000
+270m,20000,uniform,8,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r30,6000
+270m,20000,uniform,8,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r40,8000
+270m,20000,uniform,8,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r50,10000
+270m,20000,uniform,8,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r60,12000
+270m,20000,uniform,8,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r70,14000
+270m,20000,uniform,8,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r80,16000
+270m,20000,uniform,8,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s8-parent,270m-20k-uniform-s8-r90,18000
+270m,20000,uniform,8,1.0,6,270m-20k-uniform-s8-parent,,20000
+270m,20000,uniform,9,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r10,2000
+270m,20000,uniform,9,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r20,4000
+270m,20000,uniform,9,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r30,6000
+270m,20000,uniform,9,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r40,8000
+270m,20000,uniform,9,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r50,10000
+270m,20000,uniform,9,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r60,12000
+270m,20000,uniform,9,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r70,14000
+270m,20000,uniform,9,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r80,16000
+270m,20000,uniform,9,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s9-parent,270m-20k-uniform-s9-r90,18000
+270m,20000,uniform,9,1.0,6,270m-20k-uniform-s9-parent,,20000
+270m,20000,uniform,10,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r10,2000
+270m,20000,uniform,10,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r20,4000
+270m,20000,uniform,10,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r30,6000
+270m,20000,uniform,10,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r40,8000
+270m,20000,uniform,10,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r50,10000
+270m,20000,uniform,10,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r60,12000
+270m,20000,uniform,10,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r70,14000
+270m,20000,uniform,10,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r80,16000
+270m,20000,uniform,10,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s10-parent,270m-20k-uniform-s10-r90,18000
+270m,20000,uniform,10,1.0,6,270m-20k-uniform-s10-parent,,20000
+270m,20000,uniform,11,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r10,2000
+270m,20000,uniform,11,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r20,4000
+270m,20000,uniform,11,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r30,6000
+270m,20000,uniform,11,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r40,8000
+270m,20000,uniform,11,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r50,10000
+270m,20000,uniform,11,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r60,12000
+270m,20000,uniform,11,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r70,14000
+270m,20000,uniform,11,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r80,16000
+270m,20000,uniform,11,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s11-parent,270m-20k-uniform-s11-r90,18000
+270m,20000,uniform,11,1.0,6,270m-20k-uniform-s11-parent,,20000
+270m,20000,uniform,12,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r10,2000
+270m,20000,uniform,12,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r20,4000
+270m,20000,uniform,12,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r30,6000
+270m,20000,uniform,12,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r40,8000
+270m,20000,uniform,12,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r50,10000
+270m,20000,uniform,12,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r60,12000
+270m,20000,uniform,12,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r70,14000
+270m,20000,uniform,12,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r80,16000
+270m,20000,uniform,12,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s12-parent,270m-20k-uniform-s12-r90,18000
+270m,20000,uniform,12,1.0,6,270m-20k-uniform-s12-parent,,20000
+270m,20000,uniform,13,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r10,2000
+270m,20000,uniform,13,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r20,4000
+270m,20000,uniform,13,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r30,6000
+270m,20000,uniform,13,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r40,8000
+270m,20000,uniform,13,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r50,10000
+270m,20000,uniform,13,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r60,12000
+270m,20000,uniform,13,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r70,14000
+270m,20000,uniform,13,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r80,16000
+270m,20000,uniform,13,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s13-parent,270m-20k-uniform-s13-r90,18000
+270m,20000,uniform,13,1.0,6,270m-20k-uniform-s13-parent,,20000
+270m,20000,uniform,14,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r10,2000
+270m,20000,uniform,14,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r20,4000
+270m,20000,uniform,14,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r30,6000
+270m,20000,uniform,14,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r40,8000
+270m,20000,uniform,14,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r50,10000
+270m,20000,uniform,14,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r60,12000
+270m,20000,uniform,14,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r70,14000
+270m,20000,uniform,14,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r80,16000
+270m,20000,uniform,14,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s14-parent,270m-20k-uniform-s14-r90,18000
+270m,20000,uniform,14,1.0,6,270m-20k-uniform-s14-parent,,20000
+270m,20000,uniform,15,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r10,2000
+270m,20000,uniform,15,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r20,4000
+270m,20000,uniform,15,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r30,6000
+270m,20000,uniform,15,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r40,8000
+270m,20000,uniform,15,0.5,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r50,10000
+270m,20000,uniform,15,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r60,12000
+270m,20000,uniform,15,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r70,14000
+270m,20000,uniform,15,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r80,16000
+270m,20000,uniform,15,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s15-parent,270m-20k-uniform-s15-r90,18000
+270m,20000,uniform,15,1.0,6,270m-20k-uniform-s15-parent,,20000
+270m,20000,uniform,16,0.1,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r10,2000
+270m,20000,uniform,16,0.2,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r20,4000
+270m,20000,uniform,16,0.3,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r30,6000
+270m,20000,uniform,16,0.4,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r40,8000
+270m,20000,uniform,16,0.5,6,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r50,10000
+270m,20000,uniform,16,0.6,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r60,12000
+270m,20000,uniform,16,0.7,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r70,14000
+270m,20000,uniform,16,0.8,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r80,16000
+270m,20000,uniform,16,0.9,6 10 11 12 13 14 15 16,270m-20k-uniform-s16-parent,270m-20k-uniform-s16-r90,18000
+270m,20000,uniform,16,1.0,6,270m-20k-uniform-s16-parent,,20000
+600m,20000,inverse_rank,1,0.0,9,,600m-20k-baseline,0
+600m,20000,inverse_rank,2,0.1,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r10,2000
+600m,20000,inverse_rank,2,0.2,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r20,4000
+600m,20000,inverse_rank,2,0.3,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r30,6000
+600m,20000,inverse_rank,2,0.4,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r40,8000
+600m,20000,inverse_rank,2,0.5,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r50,10000
+600m,20000,inverse_rank,2,0.6,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r60,12000
+600m,20000,inverse_rank,2,0.7,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r70,14000
+600m,20000,inverse_rank,2,0.8,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r80,16000
+600m,20000,inverse_rank,2,0.9,9,600m-20k-inverse-rank-s2-parent,600m-20k-inverse-rank-s2-r90,18000
+600m,20000,inverse_rank,2,1.0,9,600m-20k-inverse-rank-s2-parent,,20000
+600m,20000,inverse_rank,3,0.1,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r10,2000
+600m,20000,inverse_rank,3,0.2,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r20,4000
+600m,20000,inverse_rank,3,0.3,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r30,6000
+600m,20000,inverse_rank,3,0.4,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r40,8000
+600m,20000,inverse_rank,3,0.5,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r50,10000
+600m,20000,inverse_rank,3,0.6,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r60,12000
+600m,20000,inverse_rank,3,0.7,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r70,14000
+600m,20000,inverse_rank,3,0.8,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r80,16000
+600m,20000,inverse_rank,3,0.9,9,600m-20k-inverse-rank-s3-parent,600m-20k-inverse-rank-s3-r90,18000
+600m,20000,inverse_rank,4,0.1,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r10,2000
+600m,20000,inverse_rank,4,0.2,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r20,4000
+600m,20000,inverse_rank,4,0.3,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r30,6000
+600m,20000,inverse_rank,4,0.4,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r40,8000
+600m,20000,inverse_rank,4,0.5,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r50,10000
+600m,20000,inverse_rank,4,0.6,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r60,12000
+600m,20000,inverse_rank,4,0.7,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r70,14000
+600m,20000,inverse_rank,4,0.8,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r80,16000
+600m,20000,inverse_rank,4,0.9,9,600m-20k-inverse-rank-s4-parent,600m-20k-inverse-rank-s4-r90,18000
+600m,20000,inverse_rank,5,0.1,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r10,2000
+600m,20000,inverse_rank,5,0.2,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r20,4000
+600m,20000,inverse_rank,5,0.3,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r30,6000
+600m,20000,inverse_rank,5,0.4,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r40,8000
+600m,20000,inverse_rank,5,0.5,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r50,10000
+600m,20000,inverse_rank,5,0.6,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r60,12000
+600m,20000,inverse_rank,5,0.7,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r70,14000
+600m,20000,inverse_rank,5,0.8,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r80,16000
+600m,20000,inverse_rank,5,0.9,9,600m-20k-inverse-rank-s5-parent,600m-20k-inverse-rank-s5-r90,18000
+600m,20000,inverse_rank,6,0.1,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r10,2000
+600m,20000,inverse_rank,6,0.2,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r20,4000
+600m,20000,inverse_rank,6,0.3,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r30,6000
+600m,20000,inverse_rank,6,0.4,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r40,8000
+600m,20000,inverse_rank,6,0.5,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r50,10000
+600m,20000,inverse_rank,6,0.6,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r60,12000
+600m,20000,inverse_rank,6,0.7,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r70,14000
+600m,20000,inverse_rank,6,0.8,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r80,16000
+600m,20000,inverse_rank,6,0.9,9,600m-20k-inverse-rank-s6-parent,600m-20k-inverse-rank-s6-r90,18000
+600m,20000,inverse_rank,7,0.1,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r10,2000
+600m,20000,inverse_rank,7,0.2,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r20,4000
+600m,20000,inverse_rank,7,0.3,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r30,6000
+600m,20000,inverse_rank,7,0.4,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r40,8000
+600m,20000,inverse_rank,7,0.5,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r50,10000
+600m,20000,inverse_rank,7,0.6,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r60,12000
+600m,20000,inverse_rank,7,0.7,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r70,14000
+600m,20000,inverse_rank,7,0.8,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r80,16000
+600m,20000,inverse_rank,7,0.9,9,600m-20k-inverse-rank-s7-parent,600m-20k-inverse-rank-s7-r90,18000
+600m,20000,inverse_rank,8,0.1,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r10,2000
+600m,20000,inverse_rank,8,0.2,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r20,4000
+600m,20000,inverse_rank,8,0.3,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r30,6000
+600m,20000,inverse_rank,8,0.4,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r40,8000
+600m,20000,inverse_rank,8,0.5,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r50,10000
+600m,20000,inverse_rank,8,0.6,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r60,12000
+600m,20000,inverse_rank,8,0.7,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r70,14000
+600m,20000,inverse_rank,8,0.8,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r80,16000
+600m,20000,inverse_rank,8,0.9,9,600m-20k-inverse-rank-s8-parent,600m-20k-inverse-rank-s8-r90,18000
+600m,20000,inverse_rank,9,0.1,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r10,2000
+600m,20000,inverse_rank,9,0.2,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r20,4000
+600m,20000,inverse_rank,9,0.3,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r30,6000
+600m,20000,inverse_rank,9,0.4,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r40,8000
+600m,20000,inverse_rank,9,0.5,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r50,10000
+600m,20000,inverse_rank,9,0.6,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r60,12000
+600m,20000,inverse_rank,9,0.7,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r70,14000
+600m,20000,inverse_rank,9,0.8,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r80,16000
+600m,20000,inverse_rank,9,0.9,9,600m-20k-inverse-rank-s9-parent,600m-20k-inverse-rank-s9-r90,18000
+600m,20000,inverse_rank,10,0.1,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r10,2000
+600m,20000,inverse_rank,10,0.2,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r20,4000
+600m,20000,inverse_rank,10,0.3,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r30,6000
+600m,20000,inverse_rank,10,0.4,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r40,8000
+600m,20000,inverse_rank,10,0.5,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r50,10000
+600m,20000,inverse_rank,10,0.6,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r60,12000
+600m,20000,inverse_rank,10,0.7,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r70,14000
+600m,20000,inverse_rank,10,0.8,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r80,16000
+600m,20000,inverse_rank,10,0.9,9,600m-20k-inverse-rank-s10-parent,600m-20k-inverse-rank-s10-r90,18000
+600m,20000,inverse_rank,11,0.1,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r10,2000
+600m,20000,inverse_rank,11,0.2,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r20,4000
+600m,20000,inverse_rank,11,0.3,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r30,6000
+600m,20000,inverse_rank,11,0.4,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r40,8000
+600m,20000,inverse_rank,11,0.5,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r50,10000
+600m,20000,inverse_rank,11,0.6,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r60,12000
+600m,20000,inverse_rank,11,0.7,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r70,14000
+600m,20000,inverse_rank,11,0.8,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r80,16000
+600m,20000,inverse_rank,11,0.9,9,600m-20k-inverse-rank-s11-parent,600m-20k-inverse-rank-s11-r90,18000
+600m,20000,inverse_rank,12,0.1,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r10,2000
+600m,20000,inverse_rank,12,0.2,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r20,4000
+600m,20000,inverse_rank,12,0.3,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r30,6000
+600m,20000,inverse_rank,12,0.4,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r40,8000
+600m,20000,inverse_rank,12,0.5,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r50,10000
+600m,20000,inverse_rank,12,0.6,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r60,12000
+600m,20000,inverse_rank,12,0.7,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r70,14000
+600m,20000,inverse_rank,12,0.8,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r80,16000
+600m,20000,inverse_rank,12,0.9,9,600m-20k-inverse-rank-s12-parent,600m-20k-inverse-rank-s12-r90,18000
+600m,20000,inverse_rank,13,0.1,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r10,2000
+600m,20000,inverse_rank,13,0.2,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r20,4000
+600m,20000,inverse_rank,13,0.3,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r30,6000
+600m,20000,inverse_rank,13,0.4,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r40,8000
+600m,20000,inverse_rank,13,0.5,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r50,10000
+600m,20000,inverse_rank,13,0.6,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r60,12000
+600m,20000,inverse_rank,13,0.7,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r70,14000
+600m,20000,inverse_rank,13,0.8,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r80,16000
+600m,20000,inverse_rank,13,0.9,9,600m-20k-inverse-rank-s13-parent,600m-20k-inverse-rank-s13-r90,18000
+600m,20000,uniform,1,0.0,8 24 25 26 27 28 29 30,,600m-20k-baseline,0
+600m,20000,uniform,2,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r10,2000
+600m,20000,uniform,2,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r20,4000
+600m,20000,uniform,2,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r30,6000
+600m,20000,uniform,2,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r40,8000
+600m,20000,uniform,2,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r50,10000
+600m,20000,uniform,2,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r60,12000
+600m,20000,uniform,2,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r70,14000
+600m,20000,uniform,2,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r80,16000
+600m,20000,uniform,2,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s2-parent,600m-20k-uniform-s2-r90,18000
+600m,20000,uniform,2,1.0,8,600m-20k-uniform-s2-parent,,20000
+600m,20000,uniform,3,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r10,2000
+600m,20000,uniform,3,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r20,4000
+600m,20000,uniform,3,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r30,6000
+600m,20000,uniform,3,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r40,8000
+600m,20000,uniform,3,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r50,10000
+600m,20000,uniform,3,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r60,12000
+600m,20000,uniform,3,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r70,14000
+600m,20000,uniform,3,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r80,16000
+600m,20000,uniform,3,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s3-parent,600m-20k-uniform-s3-r90,18000
+600m,20000,uniform,3,1.0,8,600m-20k-uniform-s3-parent,,20000
+600m,20000,uniform,4,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r10,2000
+600m,20000,uniform,4,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r20,4000
+600m,20000,uniform,4,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r30,6000
+600m,20000,uniform,4,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r40,8000
+600m,20000,uniform,4,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r50,10000
+600m,20000,uniform,4,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r60,12000
+600m,20000,uniform,4,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r70,14000
+600m,20000,uniform,4,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r80,16000
+600m,20000,uniform,4,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s4-parent,600m-20k-uniform-s4-r90,18000
+600m,20000,uniform,4,1.0,8,600m-20k-uniform-s4-parent,,20000
+600m,20000,uniform,5,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r10,2000
+600m,20000,uniform,5,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r20,4000
+600m,20000,uniform,5,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r30,6000
+600m,20000,uniform,5,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r40,8000
+600m,20000,uniform,5,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r50,10000
+600m,20000,uniform,5,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r60,12000
+600m,20000,uniform,5,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r70,14000
+600m,20000,uniform,5,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r80,16000
+600m,20000,uniform,5,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s5-parent,600m-20k-uniform-s5-r90,18000
+600m,20000,uniform,6,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r10,2000
+600m,20000,uniform,6,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r20,4000
+600m,20000,uniform,6,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r30,6000
+600m,20000,uniform,6,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r40,8000
+600m,20000,uniform,6,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r50,10000
+600m,20000,uniform,6,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r60,12000
+600m,20000,uniform,6,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r70,14000
+600m,20000,uniform,6,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r80,16000
+600m,20000,uniform,6,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s6-parent,600m-20k-uniform-s6-r90,18000
+600m,20000,uniform,6,1.0,8,600m-20k-uniform-s6-parent,,20000
+600m,20000,uniform,7,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r10,2000
+600m,20000,uniform,7,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r20,4000
+600m,20000,uniform,7,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r30,6000
+600m,20000,uniform,7,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r40,8000
+600m,20000,uniform,7,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r50,10000
+600m,20000,uniform,7,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r60,12000
+600m,20000,uniform,7,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r70,14000
+600m,20000,uniform,7,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r80,16000
+600m,20000,uniform,7,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s7-parent,600m-20k-uniform-s7-r90,18000
+600m,20000,uniform,7,1.0,8,600m-20k-uniform-s7-parent,,20000
+600m,20000,uniform,8,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r10,2000
+600m,20000,uniform,8,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r20,4000
+600m,20000,uniform,8,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r30,6000
+600m,20000,uniform,8,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r40,8000
+600m,20000,uniform,8,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r50,10000
+600m,20000,uniform,8,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r60,12000
+600m,20000,uniform,8,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r70,14000
+600m,20000,uniform,8,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r80,16000
+600m,20000,uniform,8,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s8-parent,600m-20k-uniform-s8-r90,18000
+600m,20000,uniform,8,1.0,8,600m-20k-uniform-s8-parent,,20000
+600m,20000,uniform,9,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r10,2000
+600m,20000,uniform,9,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r20,4000
+600m,20000,uniform,9,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r30,6000
+600m,20000,uniform,9,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r40,8000
+600m,20000,uniform,9,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r50,10000
+600m,20000,uniform,9,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r60,12000
+600m,20000,uniform,9,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r70,14000
+600m,20000,uniform,9,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r80,16000
+600m,20000,uniform,9,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s9-parent,600m-20k-uniform-s9-r90,18000
+600m,20000,uniform,9,1.0,8,600m-20k-uniform-s9-parent,,20000
+600m,20000,uniform,10,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r10,2000
+600m,20000,uniform,10,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r20,4000
+600m,20000,uniform,10,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r30,6000
+600m,20000,uniform,10,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r40,8000
+600m,20000,uniform,10,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r50,10000
+600m,20000,uniform,10,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r60,12000
+600m,20000,uniform,10,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r70,14000
+600m,20000,uniform,10,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r80,16000
+600m,20000,uniform,10,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s10-parent,600m-20k-uniform-s10-r90,18000
+600m,20000,uniform,10,1.0,8,600m-20k-uniform-s10-parent,,20000
+600m,20000,uniform,11,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r10,2000
+600m,20000,uniform,11,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r20,4000
+600m,20000,uniform,11,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r30,6000
+600m,20000,uniform,11,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r40,8000
+600m,20000,uniform,11,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r50,10000
+600m,20000,uniform,11,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r60,12000
+600m,20000,uniform,11,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r70,14000
+600m,20000,uniform,11,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r80,16000
+600m,20000,uniform,11,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s11-parent,600m-20k-uniform-s11-r90,18000
+600m,20000,uniform,11,1.0,8,600m-20k-uniform-s11-parent,,20000
+600m,20000,uniform,12,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r10,2000
+600m,20000,uniform,12,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r20,4000
+600m,20000,uniform,12,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r30,6000
+600m,20000,uniform,12,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r40,8000
+600m,20000,uniform,12,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r50,10000
+600m,20000,uniform,12,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r60,12000
+600m,20000,uniform,12,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r70,14000
+600m,20000,uniform,12,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r80,16000
+600m,20000,uniform,12,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s12-parent,600m-20k-uniform-s12-r90,18000
+600m,20000,uniform,12,1.0,8,600m-20k-uniform-s12-parent,,20000
+600m,20000,uniform,13,0.1,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r10,2000
+600m,20000,uniform,13,0.2,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r20,4000
+600m,20000,uniform,13,0.3,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r30,6000
+600m,20000,uniform,13,0.4,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r40,8000
+600m,20000,uniform,13,0.5,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r50,10000
+600m,20000,uniform,13,0.6,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r60,12000
+600m,20000,uniform,13,0.7,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r70,14000
+600m,20000,uniform,13,0.8,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r80,16000
+600m,20000,uniform,13,0.9,8 24 25 26 27 28 29 30,600m-20k-uniform-s13-parent,600m-20k-uniform-s13-r90,18000
+600m,20000,uniform,13,1.0,8,600m-20k-uniform-s13-parent,,20000

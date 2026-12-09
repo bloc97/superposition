@@ -1,0 +1,44 @@
+[model]
+flavor = "ablation_600m"
+dim = 960
+n_layers = 32
+hidden_dim = 2560
+n_heads = 15
+n_kv_heads = 5
+rope_theta = 10000
+vocab_size = 128256
+tie_word_embeddings = false
+
+[training]
+dataset = "DCLM baseline 1.0"
+tokenizer = "Llama 3.1 8B"
+global_batch_size = 1024
+max_grad_norm = 1.0
+total_steps = 20000
+
+[optimizer]
+name = "AdamW"
+lr = 1e-3
+eps = 1e-8
+beta1 = 0.9
+beta2 = 0.95
+weight_decay = 0.1
+
+[lr_scheduler]
+warmup_steps = 2000
+decay_type = "linear"
+min_lr_factor = 0.01
+
+[superposition]
+end_step = 6000
+bag_size = 6
+raw_sequence_length = 12288
+model_sequence_length = 2048
+decay_ratio = 0.0
+
+[recovery]
+end_step = 20000
+bag_size = 1
+raw_sequence_length = 2048
+model_sequence_length = 2048
+decay_ratio = 0.1

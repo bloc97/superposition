@@ -1,0 +1,11 @@
+{
+  "lr_scheduler.decay_type": "linear",
+  "lr_scheduler.min_lr_factor": 0.01,
+  "lr_scheduler.warmup_steps": 2000,
+  "optimizer.beta1": 0.9,
+  "optimizer.beta2": 0.95,
+  "optimizer.eps": 1e-08,
+  "optimizer.name": "AdamW",
+  "optimizer.weight_decay": 0.1,
+  "training.max_norm": 1.0
+}

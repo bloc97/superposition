@@ -1,0 +1,6 @@
+figure,run_id,preset_id,data_file,first_step,last_step,logged_points
+3,3b-baseline-20000,3b-baseline-20000,figure3-loss.csv.gz,2,20000,19999
+3,3b-baseline-36000,3b-baseline-36000,figure3-loss.csv.gz,34001,36000,2000
+3,3b-baseline-50000,3b-baseline-50000,figure3-loss.csv.gz,18001,50000,32000
+3,3b-tst-20000,3b-tst-sequence-phase1,figure3-loss.csv.gz,2,6000,5999
+3,3b-tst-20000,3b-tst-sequence-recovery,figure3-loss.csv.gz,6001,20000,14000

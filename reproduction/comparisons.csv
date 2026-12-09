@@ -1,0 +1,5 @@
+figure,panel,constraint,tst_run_id,baseline_run_id
+1,,matched_loss,10b-a1b-tst-49983,10b-a1b-baseline-125000
+3,a,equal_flops,3b-tst-20000,3b-baseline-20000
+3,b,matched_loss,3b-tst-20000,3b-baseline-36000
+3,c,equal_raw_data,3b-tst-20000,3b-baseline-50000
