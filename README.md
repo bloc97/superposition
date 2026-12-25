@@ -11,6 +11,7 @@ At 3B parameters, TST reached a final loss of **2.676 in 247 B200-hours**. A con
 - **Implement TST in a trainer.** Start with the three PyTorch functions and the worked example in the porting guide. [Snippets](snippets.py) · [Porting guide](AGENTS.md)
 - **Choose a dense training recipe.** Four portable TOMLs give the model dimensions, optimizer settings, raw and model sequence lengths, and recovery boundary. [Configs](configs/)
 - **Reproduce a paper result.** Find the published target, matching training presets, and available step-loss measurements. The guide works through the 3B comparison and the 270M sweep. [Reproduction guide](REPRODUCING.md)
+- **Run the objective faster (optional).** A fused Triton `next_bag_loss` with the same contract as the reference: one pass over the logits, so the vocabulary head keeps plain-CE activation memory (23.5 GiB instead of 117.5 GiB at the 3B shape, 5.3 ms instead of 50.4 ms per step). Loss and gradients match the reference to float32 rounding. [Fused kernel](triton_bag_ce.py) · [Parity check and bench](bench_triton_bag_ce.py)
 
 ## Cite this work
 
